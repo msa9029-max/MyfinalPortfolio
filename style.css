@@ -98,7 +98,16 @@ button, a {
     transform: scale(1.1);
 }
 
+/* Floating star animation */
 
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
 
+    50% {
+        transform: translateY(-15px);
+    }
+}
 
 
