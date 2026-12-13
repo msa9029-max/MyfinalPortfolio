@@ -1,3 +1,223 @@
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    color: #12b8d2;
+    background-color: #080509;
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0 0 25px;
+}
+
+button, a {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* Page 1: Home */
+
+#home {
+    background-image: url("images/stars.png"),
+        linear-gradient(#080509, #68215f);
+}
+
+.logo {
+    width: 80%;
+    max-width: 900px;
+}
+
+.scroll-text {
+    font-size: 24px;
+    color: #12b8d2;
+    margin: -10px 0 0;
+}
+
+
+/* Page 2: About Me */
+
+#about {
+    background-image: url("images/stars.png"),
+        linear-gradient(#68215f, #e37bcf);
+}
+
+#about h2 {
+    color: black;
+}
+
+.bio {
+    background-color: #12b8d2;
+    color: #123747;
+    width: 90%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* Page 3: Projects */
+
+#projects {
+    background-image: url("images/stars.png"),
+        linear-gradient(#e37bcf, #68215f);
+}
+
+#projects h2 {
+    color: #fbd0e9;
+    text-shadow: 0 0 15px #d86ac5;
+    margin-bottom: 40px;
+}
+
+.project-stars {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 80px;
+    width: 90%;
+    max-width: 700px;
+}
+
+.star {
+    position: relative;
+    background: none;
+    border: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.star img {
+    width: 100%;
+    max-width: 270px;
+    transition: filter 0.3s;
+}
+
+/* Text on top of the stars */
+
+.star span {
+    position: absolute;
+    width: 55%;
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* Star positions */
+
+.star:nth-child(odd) {
+    top: 20px;
+}
+
+.star:nth-child(even) {
+    top: -15px;
+}
+
+/* Highlight the stars when hovering */
+
+.star:hover img,
+.star:focus-visible img {
+    filter: brightness(1.5) drop-shadow(0 0 25px #7cefff);
+}
+
+
+/* Page 4: Ending */
+
+#ending {
+    background-image: url("images/stars.png"),
+        linear-gradient(#68215f, #080509);
+}
+
+#ending h2 {
+    color: #fbd0e9;
+    font-size: clamp(26px, 5vw, 50px);
+    text-shadow: 0 0 15px #d86ac5;
+}
+
+
+/* Individual project page */
+
+#project-page {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background-color: #4b104f;
+    background-image: url("images/stars.png");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 30px 100px;
+    overflow-y: auto;
+    text-align: center;
+}
+
+#project-title {
+    color: #fbd0e9;
+    font-size: 40px;
+}
+
+.project-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+#project-image {
+    width: 50%;
+    max-width: 650px;
+}
+
+.project-info {
+    background-color: #a346a0;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 550px;
+    flex: 1;
+    text-align: left;
+}
+
+#project-description {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* Link to the original project */
+
 #project-link {
     display: block;
     width: fit-content;
@@ -49,6 +269,12 @@
 
     .scroll-text {
         font-size: 18px;
+        margin-top: -5px;
+    }
+
+    .bio {
+        padding: 20px;
+        font-size: 16px;
     }
 
     .project-stars {
@@ -64,11 +290,6 @@
     .star:nth-child(odd),
     .star:nth-child(even) {
         top: 0;
-    }
-
-    .bio {
-        padding: 20px;
-        font-size: 16px;
     }
 
     #project-page {
