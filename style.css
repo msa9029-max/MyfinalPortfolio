@@ -169,7 +169,85 @@ button, a {
     margin: 40px auto;
 }
 
+#project-image {
+    width: 40%;
+}
+
+.project-info {
+    background-color: #a346a0;
+    color: white;
+    padding: 30px;
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+#project-link {
+    display: inline-block;
+    background-color: #fbd0e9;
+    color: #4b104f;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+.back-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #12b8d2;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+}
 
 
+/* Responsive design */
 
+@media (max-width: 600px) {
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .logo {
+        width: 95%;
+    }
+
+    .scroll-text {
+        font-size: 18px;
+    }
+
+    .project-stars {
+        width: 100%;
+        gap: 25px 15px;
+    }
+
+    .bio {
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    #project-page {
+        padding: 20px 20px 90px;
+    }
+
+    .project-content {
+        flex-direction: column;
+        margin: 20px auto;
+    }
+
+    #project-image {
+        width: 65%;
+    }
+
+    .project-info {
+        font-size: 16px;
+        padding: 20px;
+    }
+}
 
