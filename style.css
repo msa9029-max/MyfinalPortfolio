@@ -66,5 +66,39 @@ button, a {
     background-position: center;
 }
 
+#projects h2 {
+    color: #fbd0e9;
+}
+
+.project-stars {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 50px;
+    width: 90%;
+    max-width: 750px;
+}
+
+.star {
+    background: none;
+    border: none;
+    padding: 0;
+    animation: float 4s ease-in-out infinite;
+}
+
+.star img {
+    width: 100%;
+    transition: transform 0.3s;
+}
+
+.star:nth-child(even) {
+    animation-delay: 1s;
+}
+
+.star:hover img {
+    transform: scale(1.1);
+}
+
+
+
 
 
