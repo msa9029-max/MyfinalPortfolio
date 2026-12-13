@@ -58,7 +58,7 @@ function openProject(index) {
 }
 
 
-// Close the project and return to page 2
+// Close the project and return to the projects section
 
 function closeProject() {
 
