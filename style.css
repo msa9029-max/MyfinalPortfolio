@@ -130,6 +130,46 @@ button, a {
     line-height: 1.7;
 }
 
+/* Closing section */
+
+#ending {
+    background-image: url("images/stars.png"),
+        linear-gradient(#68215f, #080509);
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Individual project page */
+
+#project-page {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background-color: #4b104f;
+    background-image: url("images/stars.png");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    overflow-y: auto;
+    text-align: center;
+}
+
+#project-title {
+    color: #fbd0e9;
+}
+
+.project-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+
 
 
 
