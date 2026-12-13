@@ -42,3 +42,10 @@ button, a {
     background-size: cover;
     background-position: center;
 }
+
+
+.logo {
+    width: 75%;
+    max-width: 850px;
+}
+
