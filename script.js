@@ -1,3 +1,4 @@
+
 // Information about each project
 
 const projects = [
