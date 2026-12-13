@@ -33,3 +33,12 @@ h2 {
 button, a {
     cursor: pointer;
 }
+
+/* Home section */
+
+#home {
+    background-image: url("images/stars.png"),
+        linear-gradient(#080509, #68215f);
+    background-size: cover;
+    background-position: center;
+}
