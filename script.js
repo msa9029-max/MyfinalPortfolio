@@ -1,5 +1,13 @@
-
 // Information about each project
+
+const projects = [
+    {
+        title: "CHASE",
+        image: "images/1.png",
+        description: "CHASE is a short horror film about a person being watched and chased. My partner and I were inspired by the Backrooms, especially as we walked around the Arts Center and B2 looking for spaces to film. We focused on capturing different spaces, surveillance cameras, and clues to create a sense of mystery. When creating the website, I took inspiration from my favorite scene, the green hallway, and used dark green, black, and orange throughout the design.",
+        link: "https://msa9029-max.github.io/project1-MozaAlMazrouei/"
+    },
+
     {
         title: "Fitting the Mold",
         image: "images/2.png",
