@@ -1,61 +1,77 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mim's Universe</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-        <section id="home">
+    <!-- Page 1: Home -->
+    <section id="home">
         <img class="logo" src="images/title.png" alt="Mim's Universe">
-        <a class="scroll-text" href="#projects">Scroll to explore!</a>
+        <p class="scroll-text">Scroll to explore!</p>
     </section>
 
+
+    <!-- Page 2: Projects -->
     <section id="projects">
         <h2>Click to explore!</h2>
 
         <div class="project-stars">
+
             <button class="star" onclick="openProject(0)">
-                <img src="images/project1.png" alt="CHASE">
+                <img src="images/star.png" alt="">
+                <span>CHASE</span>
             </button>
 
             <button class="star" onclick="openProject(1)">
-                <img src="images/project2.png" alt="DONUT">
+                <img src="images/star.png" alt="">
+                <span>Fitting the Mold</span>
             </button>
 
             <button class="star" onclick="openProject(2)">
-                <img src="images/project3.png" alt="LAST SIGNAL">
+                <img src="images/star.png" alt="">
+                <span>Lost in the Desert</span>
             </button>
 
             <button class="star" onclick="openProject(3)">
-                <img src="images/project4.png" alt="NO WAY OUT">
+                <img src="images/star.png" alt="">
+                <span>No Way Out</span>
             </button>
+
         </div>
     </section>
 
-    <!-- About me section -->
+
+    <!-- Page 3: About Me -->
     <section id="about">
         <h2>⋆｡°✩ About Me ✩°｡⋆</h2>
 
         <div class="bio">
             <p>
-                Hi! I'm Mim, an Interactive Media student at
-                NYU Abu Dhabi. I like exploring different forms
-                of media,specifically focusing on art and technology.
+                Hi! I'm Moza, also known as Mim! I'm an Interactive
+                Media student at NYU Abu Dhabi who enjoys exploring
+                different forms of art, media, and technology.
             </p>
 
             <p>
-                This little universe is a collection of the
-                projects I created throughout Communications Lab,
-                where I experimented with different ways of
-                telling stories through interactive experiences in a form of a website.
+                I created this little universe to showcase the four
+                projects I worked on throughout Communications Lab.
+                Each project allowed me to explore different ways
+                of telling stories through interactive experiences.
             </p>
         </div>
     </section>
 
-    <!-- last page -->
+
+    <!-- Page 4: Ending -->
     <section id="ending">
         <h2>
             Thank you for exploring<br>
@@ -63,11 +79,15 @@
         </h2>
     </section>
 
+
+    <!-- Individual project page -->
     <div id="project-page">
+
         <h2 id="project-title"></h2>
 
         <div class="project-content">
-            <img id="project-image" src="" alt="">
+
+            <img id="project-image" alt="">
 
             <div class="project-info">
                 <p id="project-description"></p>
@@ -77,14 +97,18 @@
                     Click to experience!
                 </a>
             </div>
+
         </div>
 
+        <!-- Back button -->
         <button class="back-button" onclick="closeProject()"
                 aria-label="Back to projects">
             ↩
         </button>
+
     </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
