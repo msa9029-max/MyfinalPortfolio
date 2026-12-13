@@ -68,11 +68,23 @@ button, a {
 }
 
 #about h2 {
-    color: black;
     background-color: #12b8d2;
+    color: black;
     padding: 10px 25px;
     border-radius: 25px;
     margin-bottom: 25px;
+}
+
+.bio {
+    background-color: #12b8d2;
+    color: black;
+    width: 90%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
 }
 
 /* Page 3: Projects */
