@@ -118,7 +118,7 @@ button, a {
 /* Page 3: Projects */
 
 #projects {
-    background-image: url("images/stars.png"),
+    background-image: url("assets/stars.png"),
         linear-gradient(#e37bcf, #68215f);
 }
 
@@ -183,7 +183,7 @@ button, a {
 /* Page 4: Ending */
 
 #ending {
-    background-image: url("images/stars.png"),
+    background-image: url("assets/stars.png"),
         linear-gradient(#68215f, #080509);
 }
 
@@ -202,7 +202,7 @@ button, a {
     inset: 0;
     z-index: 10;
     background-color: #4b104f;
-    background-image: url("images/stars.png");
+    background-image: url("assets/stars.png");
     background-size: cover;
     background-position: center;
     padding: 40px 30px 100px;
