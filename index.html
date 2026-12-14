@@ -5,8 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mim's Universe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Page 1: Home -->
@@ -15,11 +17,17 @@
         <p class="scroll-text">Scroll to explore!</p>
     </section>
 
+
 <!-- Page 2: About Me -->
+
 <section id="about">
+
     <h2>⋆｡°✩ About Me ✩°｡⋆</h2>
+
     <div class="about-content">
+
         <img class="me" src="images/me.png" alt="Picture of me">
+
         <div class="bio">
             <p>
                 Hi! I'm Moza, also known as Mim! I'm an Interactive
@@ -39,11 +47,17 @@
 
 </section>
 
+
     <!-- Page 3: Projects -->
     <section id="projects">
         <h2>Click to explore!</h2>
 
         <div class="project-stars">
+
+            <button class="star" onclick="openProject(0)">
+                <img src="images/star.png" alt="">
+                <span>CHASE</span>
+            </button>
 
             <button class="star" onclick="openProject(1)">
                 <img src="images/star.png" alt="">
@@ -92,4 +106,16 @@
             </div>
 
         </div>
+
+        <!-- Back button -->
+        <button class="back-button" onclick="closeProject()"
+                aria-label="Back to projects">
+            ↩
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
 </html>
