@@ -1,6 +1,3 @@
-
-// Information about each project
-
 const projects = [
     {
         title: "CHASE",
