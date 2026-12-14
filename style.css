@@ -38,7 +38,7 @@ h2 {
 /* Custom cursor */
 
 body, button, a {
-    cursor: url("images/cursor.png") 0 0, auto;
+    cursor: url("assets/cursor.png") 0 0, auto;
 }
 
 button, a {
@@ -48,7 +48,7 @@ button, a {
 /* Page 1: Home */
 
 #home {
-    background-image: url("images/stars.png"),
+    background-image: url("assets/stars.png"),
         linear-gradient(#080509, #68215f);
 }
 
@@ -77,7 +77,7 @@ button, a {
 /* Page 2: About Me */
 
 #about {
-    background-image: url("images/stars.png"),
+    background-image: url("assets/stars.png"),
         linear-gradient(#68215f, #e37bcf);
 }
 
