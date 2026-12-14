@@ -18,7 +18,7 @@ body {
 }
 
 section {
-    min-height: 100vh;
+    min-height: 1000vh;
     padding: 40px 20px;
     display: flex;
     flex-direction: column;
