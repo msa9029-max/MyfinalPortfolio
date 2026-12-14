@@ -120,6 +120,9 @@ button, a {
 #projects {
     background-image: url("assets/stars.png"),
         linear-gradient(#e37bcf, #68215f);
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 #projects h2 {
