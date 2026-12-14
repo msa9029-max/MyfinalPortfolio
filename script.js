@@ -29,7 +29,7 @@ const projects = [
 ];
 
 
-// Open the selected project
+// After clicking the project
 
 function openProject(index) {
 
