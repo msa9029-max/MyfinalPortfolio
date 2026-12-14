@@ -188,6 +188,9 @@ button, a {
 #ending {
     background-image: url("assets/stars.png"),
         linear-gradient(#68215f, #080509);
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 #ending h2 {
