@@ -209,8 +209,9 @@ button, a {
     z-index: 10;
     background-color: #4b104f;
     background-image: url("assets/stars.png");
-    background-size: cover;
+    background-size: 100% 100%;
     background-position: center;
+    background-repeat: no-repeat;
     padding: 40px 30px 100px;
     overflow-y: auto;
     text-align: center;
@@ -362,21 +363,23 @@ button, a {
     }
 
     .about-content {
-    flex-direction: column;
-    gap: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .me {
+        width: 60%;
+    }
+
+    .scroll-text {
+        margin-top: -20px;
+    }
 }
 
-.me {
-    width: 60%;
-}
-
-.scroll-text {
-    margin-top: -20px;
-}
+/* Reduced motion */
 
 @media (prefers-reduced-motion: reduce) {
     .scroll-text {
         animation: none;
     }
-}
 }
